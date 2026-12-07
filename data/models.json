@@ -64,8 +64,8 @@
   {
     "name": "llama3.2",
     "description": "Meta's Llama 3.2 goes small with 1B and 3B models.",
-    "pulls": 89100000,
-    "pullsDisplay": "89.1M Pulls",
+    "pulls": 89200000,
+    "pullsDisplay": "89.2M Pulls",
     "tagsCount": 63,
     "capabilities": [
       "tools"
@@ -83,8 +83,8 @@
   {
     "name": "qwen2.5",
     "description": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens.",
-    "pulls": 48800000,
-    "pullsDisplay": "48.8M Pulls",
+    "pulls": 49000000,
+    "pullsDisplay": "49M Pulls",
     "tagsCount": 133,
     "capabilities": [
       "tools"
@@ -107,8 +107,8 @@
   {
     "name": "qwen3",
     "description": "Qwen3 is the latest generation of large language models in Qwen series.",
-    "pulls": 45900000,
-    "pullsDisplay": "45.9M Pulls",
+    "pulls": 46000000,
+    "pullsDisplay": "46M Pulls",
     "tagsCount": 58,
     "capabilities": [
       "tools",
@@ -193,8 +193,8 @@
   {
     "name": "gemma4",
     "description": "Gemma 4 models are designed to deliver frontier-level performance at each size.",
-    "pulls": 30600000,
-    "pullsDisplay": "30.6M Pulls",
+    "pulls": 30700000,
+    "pullsDisplay": "30.7M Pulls",
     "tagsCount": 51,
     "capabilities": [
       "vision",
@@ -220,8 +220,8 @@
   {
     "name": "qwen3.5",
     "description": "Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.",
-    "pulls": 28600000,
-    "pullsDisplay": "28.6M Pulls",
+    "pulls": 28700000,
+    "pullsDisplay": "28.7M Pulls",
     "tagsCount": 72,
     "capabilities": [
       "vision",
@@ -263,8 +263,8 @@
   {
     "name": "qwen2.5-coder",
     "description": "The latest series of Code-Specific Qwen models.",
-    "pulls": 24800000,
-    "pullsDisplay": "24.8M Pulls",
+    "pulls": 24900000,
+    "pullsDisplay": "24.9M Pulls",
     "tagsCount": 199,
     "capabilities": [
       "tools"
@@ -399,8 +399,8 @@
   {
     "name": "bge-m3",
     "description": "BGE-M3 is a new model from BAAI distinguished for its versatility in Multi-Functionality, Multi-Linguality, and Multi-Granularity.",
-    "pulls": 9200000,
-    "pullsDisplay": "9.2M Pulls",
+    "pulls": 9300000,
+    "pullsDisplay": "9.3M Pulls",
     "tagsCount": 3,
     "capabilities": [
       "embedding"
@@ -432,6 +432,26 @@
     "ctx": [
       "16K",
       "2K"
+    ]
+  },
+  {
+    "name": "qwen3.8",
+    "description": "Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.",
+    "pulls": 8600000,
+    "pullsDisplay": "8.6M Pulls",
+    "tagsCount": 13,
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "sizes": [
+      "27b"
+    ],
+    "updated": "4 days ago",
+    "owner": "Alibaba Cloud",
+    "ctx": [
+      "256K"
     ]
   },
   {
@@ -477,26 +497,6 @@
     ]
   },
   {
-    "name": "qwen3.8",
-    "description": "Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.",
-    "pulls": 8400000,
-    "pullsDisplay": "8.4M Pulls",
-    "tagsCount": 13,
-    "capabilities": [
-      "vision",
-      "tools",
-      "thinking"
-    ],
-    "sizes": [
-      "27b"
-    ],
-    "updated": "3 days ago",
-    "owner": "Alibaba Cloud",
-    "ctx": [
-      "256K"
-    ]
-  },
-  {
     "name": "qwen3.6",
     "description": "Qwen3.6 delivers substantial upgrades in agentic coding and thinking preservation.",
     "pulls": 8100000,
@@ -536,8 +536,8 @@
   {
     "name": "qwen3-vl",
     "description": "The most powerful vision-language model in the Qwen model family to date.",
-    "pulls": 7700000,
-    "pullsDisplay": "7.7M Pulls",
+    "pulls": 7800000,
+    "pullsDisplay": "7.8M Pulls",
     "tagsCount": 57,
     "capabilities": [
       "vision",
@@ -595,8 +595,8 @@
   {
     "name": "qwen2.5vl",
     "description": "Flagship vision-language model of Qwen and also a significant leap from the previous Qwen2-VL.",
-    "pulls": 6800000,
-    "pullsDisplay": "6.8M Pulls",
+    "pulls": 6900000,
+    "pullsDisplay": "6.9M Pulls",
     "tagsCount": 17,
     "capabilities": [
       "vision"
@@ -740,7 +740,7 @@
     "sizes": [
       "70b"
     ],
-    "updated": "1 year ago",
+    "updated": "2 years ago",
     "owner": "Meta",
     "ctx": [
       "128K"
@@ -983,7 +983,7 @@
     "sizes": [
       "120b"
     ],
-    "updated": "8 months ago",
+    "updated": "9 months ago",
     "owner": "NVIDIA",
     "ctx": [
       "256K"
@@ -1249,6 +1249,23 @@
     ]
   },
   {
+    "name": "glm-4.7-flash",
+    "description": "As the strongest model in the 30B class, GLM-4.7-Flash offers a new option for lightweight deployment that balances performance and efficiency.",
+    "pulls": 2300000,
+    "pullsDisplay": "2.3M Pulls",
+    "tagsCount": 4,
+    "capabilities": [
+      "tools",
+      "thinking"
+    ],
+    "sizes": [],
+    "updated": "6 months ago",
+    "owner": "Zhipu AI",
+    "ctx": [
+      "198K"
+    ]
+  },
+  {
     "name": "dolphin-llama3",
     "description": "Dolphin 2.9 is a new model with 8B and 70B sizes by Eric Hartford based on Llama 3.",
     "pulls": 2300000,
@@ -1267,27 +1284,10 @@
     ]
   },
   {
-    "name": "glm-4.7-flash",
-    "description": "As the strongest model in the 30B class, GLM-4.7-Flash offers a new option for lightweight deployment that balances performance and efficiency.",
-    "pulls": 2300000,
-    "pullsDisplay": "2.3M Pulls",
-    "tagsCount": 4,
-    "capabilities": [
-      "tools",
-      "thinking"
-    ],
-    "sizes": [],
-    "updated": "6 months ago",
-    "owner": "Zhipu AI",
-    "ctx": [
-      "198K"
-    ]
-  },
-  {
     "name": "starcoder",
     "description": "StarCoder is a code generation model trained on 80&#43; programming languages.",
-    "pulls": 2200000,
-    "pullsDisplay": "2.2M Pulls",
+    "pulls": 2300000,
+    "pullsDisplay": "2.3M Pulls",
     "tagsCount": 100,
     "capabilities": [],
     "sizes": [
@@ -2139,8 +2139,8 @@
   {
     "name": "internlm2",
     "description": "InternLM2.5 is a 7B parameter model tailored for practical scenarios with outstanding reasoning capability.",
-    "pulls": 1100000,
-    "pullsDisplay": "1.1M Pulls",
+    "pulls": 1200000,
+    "pullsDisplay": "1.2M Pulls",
     "tagsCount": 65,
     "capabilities": [],
     "sizes": [
@@ -2512,22 +2512,6 @@
     ]
   },
   {
-    "name": "solar",
-    "description": "A compact, yet powerful 10.7B large language model designed for single-turn conversation.",
-    "pulls": 1000000,
-    "pullsDisplay": "1M Pulls",
-    "tagsCount": 32,
-    "capabilities": [],
-    "sizes": [
-      "10.7b"
-    ],
-    "updated": "2 years ago",
-    "owner": "Upstage",
-    "ctx": [
-      "4K"
-    ]
-  },
-  {
     "name": "shieldgemma",
     "description": "ShieldGemma is set of instruction tuned models for evaluating the safety of text prompt input and text output responses against a set of defined safety policies.",
     "pulls": 1000000,
@@ -2543,6 +2527,22 @@
     "owner": "Google DeepMind",
     "ctx": [
       "8K"
+    ]
+  },
+  {
+    "name": "solar",
+    "description": "A compact, yet powerful 10.7B large language model designed for single-turn conversation.",
+    "pulls": 1000000,
+    "pullsDisplay": "1M Pulls",
+    "tagsCount": 32,
+    "capabilities": [],
+    "sizes": [
+      "10.7b"
+    ],
+    "updated": "2 years ago",
+    "owner": "Upstage",
+    "ctx": [
+      "4K"
     ]
   },
   {
@@ -2614,8 +2614,8 @@
   {
     "name": "paraphrase-multilingual",
     "description": "Sentence-transformers model that can be used for tasks like clustering or semantic search.",
-    "pulls": 984800,
-    "pullsDisplay": "984.8K Pulls",
+    "pulls": 985500,
+    "pullsDisplay": "985.5K Pulls",
     "tagsCount": 3,
     "capabilities": [
       "embedding"
@@ -2632,8 +2632,8 @@
   {
     "name": "llama-pro",
     "description": "An expansion of Llama 2 that specializes in integrating both general language understanding and domain-specific knowledge, particularly in programming and mathematics.",
-    "pulls": 977900,
-    "pullsDisplay": "977.9K Pulls",
+    "pulls": 979300,
+    "pullsDisplay": "979.3K Pulls",
     "tagsCount": 33,
     "capabilities": [],
     "sizes": [],
@@ -2646,8 +2646,8 @@
   {
     "name": "nemotron-3.5-lightning",
     "description": "NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for always-on agents.",
-    "pulls": 970500,
-    "pullsDisplay": "970.5K Pulls",
+    "pulls": 973800,
+    "pullsDisplay": "973.8K Pulls",
     "tagsCount": 11,
     "capabilities": [
       "tools",
@@ -2666,8 +2666,8 @@
   {
     "name": "yarn-mistral",
     "description": "An extension of Mistral to support context windows of 64K or 128K.",
-    "pulls": 962300,
-    "pullsDisplay": "962.3K Pulls",
+    "pulls": 963100,
+    "pullsDisplay": "963.1K Pulls",
     "tagsCount": 33,
     "capabilities": [],
     "sizes": [
@@ -2682,8 +2682,8 @@
   {
     "name": "nexusraven",
     "description": "Nexus Raven is a 13B instruction tuned model for function calling tasks.",
-    "pulls": 955800,
-    "pullsDisplay": "955.8K Pulls",
+    "pulls": 956800,
+    "pullsDisplay": "956.8K Pulls",
     "tagsCount": 32,
     "capabilities": [],
     "sizes": [
@@ -2698,8 +2698,8 @@
   {
     "name": "meditron",
     "description": "Open-source medical large language model adapted from Llama 2 to the medical domain.",
-    "pulls": 955400,
-    "pullsDisplay": "955.4K Pulls",
+    "pulls": 956500,
+    "pullsDisplay": "956.5K Pulls",
     "tagsCount": 22,
     "capabilities": [],
     "sizes": [
@@ -2716,8 +2716,8 @@
   {
     "name": "bakllava",
     "description": "BakLLaVA is a multimodal model consisting of the Mistral 7B base model augmented with the LLaVA  architecture.",
-    "pulls": 942600,
-    "pullsDisplay": "942.6K Pulls",
+    "pulls": 943400,
+    "pullsDisplay": "943.4K Pulls",
     "tagsCount": 17,
     "capabilities": [
       "vision"
@@ -2734,8 +2734,8 @@
   {
     "name": "command-r-plus",
     "description": "Command R+ is a powerful, scalable LLM purpose-built to excel at real-world enterprise use cases.",
-    "pulls": 862900,
-    "pullsDisplay": "862.9K Pulls",
+    "pulls": 863700,
+    "pullsDisplay": "863.7K Pulls",
     "tagsCount": 21,
     "capabilities": [
       "tools"
@@ -2752,8 +2752,8 @@
   {
     "name": "ornith",
     "description": "A self-improving family of open-source models for agentic coding",
-    "pulls": 840200,
-    "pullsDisplay": "840.2K Pulls",
+    "pulls": 843000,
+    "pullsDisplay": "843K Pulls",
     "tagsCount": 9,
     "capabilities": [
       "tools",
@@ -2772,8 +2772,8 @@
   {
     "name": "exaone-deep",
     "description": "EXAONE Deep exhibits superior capabilities in various reasoning tasks including math and coding benchmarks, ranging from 2.4B to 32B parameters developed and released by LG AI Research.",
-    "pulls": 813800,
-    "pullsDisplay": "813.8K Pulls",
+    "pulls": 814500,
+    "pullsDisplay": "814.5K Pulls",
     "tagsCount": 13,
     "capabilities": [],
     "sizes": [
@@ -2790,8 +2790,8 @@
   {
     "name": "nemotron3",
     "description": "NVIDIA Nemotron 3 Nano Omni is a multimodal large language model.",
-    "pulls": 789700,
-    "pullsDisplay": "789.7K Pulls",
+    "pulls": 791900,
+    "pullsDisplay": "791.9K Pulls",
     "tagsCount": 9,
     "capabilities": [
       "vision",
@@ -2811,8 +2811,8 @@
   {
     "name": "deepseek-v3.1",
     "description": "DeepSeek-V3.1-Terminus is a hybrid model that supports both thinking mode and non-thinking mode.",
-    "pulls": 772400,
-    "pullsDisplay": "772.4K Pulls",
+    "pulls": 773200,
+    "pullsDisplay": "773.2K Pulls",
     "tagsCount": 7,
     "capabilities": [
       "tools",
@@ -2830,8 +2830,8 @@
   {
     "name": "tinydolphin",
     "description": "An experimental 1.1B parameter model trained on the new Dolphin 2.8 dataset by Eric Hartford and based on TinyLlama.",
-    "pulls": 770900,
-    "pullsDisplay": "770.9K Pulls",
+    "pulls": 771900,
+    "pullsDisplay": "771.9K Pulls",
     "tagsCount": 18,
     "capabilities": [],
     "sizes": [
@@ -2846,8 +2846,8 @@
   {
     "name": "medllama2",
     "description": "Fine-tuned Llama 2 model to answer medical questions based on an open source medical dataset.",
-    "pulls": 765500,
-    "pullsDisplay": "765.5K Pulls",
+    "pulls": 766000,
+    "pullsDisplay": "766K Pulls",
     "tagsCount": 17,
     "capabilities": [],
     "sizes": [
@@ -2862,8 +2862,8 @@
   {
     "name": "nemotron-mini",
     "description": "A commercial-friendly small language model by NVIDIA optimized for roleplay, RAG QA, and function calling.",
-    "pulls": 760600,
-    "pullsDisplay": "760.6K Pulls",
+    "pulls": 761300,
+    "pullsDisplay": "761.3K Pulls",
     "tagsCount": 17,
     "capabilities": [
       "tools"
@@ -2880,8 +2880,8 @@
   {
     "name": "deepseek-ocr",
     "description": "DeepSeek-OCR is a vision-language model that can perform token-efficient OCR.",
-    "pulls": 736000,
-    "pullsDisplay": "736K Pulls",
+    "pulls": 737500,
+    "pullsDisplay": "737.5K Pulls",
     "tagsCount": 3,
     "capabilities": [
       "vision"
@@ -2898,8 +2898,8 @@
   {
     "name": "codegeex4",
     "description": "A versatile model for AI software development scenarios, including code completion.",
-    "pulls": 731700,
-    "pullsDisplay": "731.7K Pulls",
+    "pulls": 732500,
+    "pullsDisplay": "732.5K Pulls",
     "tagsCount": 17,
     "capabilities": [],
     "sizes": [
@@ -2914,8 +2914,8 @@
   {
     "name": "granite4.1",
     "description": "IBM Granite Models are a family of enterprise-ready, open foundation models.",
-    "pulls": 724500,
-    "pullsDisplay": "724.5K Pulls",
+    "pulls": 730100,
+    "pullsDisplay": "730.1K Pulls",
     "tagsCount": 48,
     "capabilities": [
       "tools"
@@ -2934,8 +2934,8 @@
   {
     "name": "opencoder",
     "description": "OpenCoder is an open and reproducible code LLM family which includes 1.5B and 8B models, supporting chat in English and Chinese languages.",
-    "pulls": 719000,
-    "pullsDisplay": "719K Pulls",
+    "pulls": 720100,
+    "pullsDisplay": "720.1K Pulls",
     "tagsCount": 9,
     "capabilities": [],
     "sizes": [
@@ -2952,8 +2952,8 @@
   {
     "name": "wizardlm-uncensored",
     "description": "Uncensored version of Wizard LM model",
-    "pulls": 687200,
-    "pullsDisplay": "687.2K Pulls",
+    "pulls": 687700,
+    "pullsDisplay": "687.7K Pulls",
     "tagsCount": 18,
     "capabilities": [],
     "sizes": [
@@ -2968,8 +2968,8 @@
   {
     "name": "nemotron",
     "description": "Llama-3.1-Nemotron-70B-Instruct is a large language model customized by NVIDIA to improve the helpfulness of LLM generated responses to user queries.",
-    "pulls": 666100,
-    "pullsDisplay": "666.1K Pulls",
+    "pulls": 666700,
+    "pullsDisplay": "666.7K Pulls",
     "tagsCount": 17,
     "capabilities": [
       "tools"
@@ -2986,8 +2986,8 @@
   {
     "name": "reflection",
     "description": "A high-performing model trained with Reflection-tuning that teaches a LLM to detect mistakes in its reasoning.",
-    "pulls": 651900,
-    "pullsDisplay": "651.9K Pulls",
+    "pulls": 652400,
+    "pullsDisplay": "652.4K Pulls",
     "tagsCount": 17,
     "capabilities": [],
     "sizes": [
@@ -3002,8 +3002,8 @@
   {
     "name": "exaone3.5",
     "description": "EXAONE 3.5 is a collection of instruction-tuned bilingual (English and Korean) generative models ranging from 2.4B to 32B parameters, developed and released by LG AI Research.",
-    "pulls": 643600,
-    "pullsDisplay": "643.6K Pulls",
+    "pulls": 645100,
+    "pullsDisplay": "645.1K Pulls",
     "tagsCount": 13,
     "capabilities": [],
     "sizes": [
@@ -3020,8 +3020,8 @@
   {
     "name": "codeup",
     "description": "Great code generation model based on Llama2.",
-    "pulls": 635000,
-    "pullsDisplay": "635K Pulls",
+    "pulls": 635500,
+    "pullsDisplay": "635.5K Pulls",
     "tagsCount": 19,
     "capabilities": [],
     "sizes": [
@@ -3036,8 +3036,8 @@
   {
     "name": "qwen3-next",
     "description": "The first installment in the Qwen3-Next series with strong performance in terms of both parameter efficiency and inference speed.",
-    "pulls": 632600,
-    "pullsDisplay": "632.6K Pulls",
+    "pulls": 633400,
+    "pullsDisplay": "633.4K Pulls",
     "tagsCount": 9,
     "capabilities": [
       "tools",
@@ -3055,8 +3055,8 @@
   {
     "name": "athene-v2",
     "description": "Athene-V2 is a 72B parameter model which excels at code completion, mathematics, and log extraction tasks.",
-    "pulls": 628900,
-    "pullsDisplay": "628.9K Pulls",
+    "pulls": 629400,
+    "pullsDisplay": "629.4K Pulls",
     "tagsCount": 17,
     "capabilities": [
       "tools"
@@ -3073,8 +3073,8 @@
   {
     "name": "nous-hermes2-mixtral",
     "description": "The Nous Hermes 2 model from Nous Research, now trained over Mixtral.",
-    "pulls": 628200,
-    "pullsDisplay": "628.2K Pulls",
+    "pulls": 628800,
+    "pullsDisplay": "628.8K Pulls",
     "tagsCount": 18,
     "capabilities": [],
     "sizes": [
@@ -3089,8 +3089,8 @@
   {
     "name": "nuextract",
     "description": "A 3.8B model fine-tuned on a private high-quality synthetic dataset for information extraction, based on Phi-3.",
-    "pulls": 607600,
-    "pullsDisplay": "607.6K Pulls",
+    "pulls": 608700,
+    "pullsDisplay": "608.7K Pulls",
     "tagsCount": 17,
     "capabilities": [],
     "sizes": [
@@ -3105,8 +3105,8 @@
   {
     "name": "everythinglm",
     "description": "Uncensored Llama2 based model with support for a 16K context window.",
-    "pulls": 607500,
-    "pullsDisplay": "607.5K Pulls",
+    "pulls": 608400,
+    "pullsDisplay": "608.4K Pulls",
     "tagsCount": 18,
     "capabilities": [],
     "sizes": [
@@ -3121,8 +3121,8 @@
   {
     "name": "megadolphin",
     "description": "MegaDolphin-2.2-120b is a transformation of Dolphin-2.2-70b created by interleaving the model with itself.",
-    "pulls": 606500,
-    "pullsDisplay": "606.5K Pulls",
+    "pulls": 607000,
+    "pullsDisplay": "607K Pulls",
     "tagsCount": 19,
     "capabilities": [],
     "sizes": [
@@ -3137,8 +3137,8 @@
   {
     "name": "mathstral",
     "description": "Math\u03a3tral: a 7B model designed for math reasoning and scientific discovery by Mistral AI.",
-    "pulls": 602000,
-    "pullsDisplay": "602K Pulls",
+    "pulls": 603100,
+    "pullsDisplay": "603.1K Pulls",
     "tagsCount": 17,
     "capabilities": [],
     "sizes": [
@@ -3153,8 +3153,8 @@
   {
     "name": "solar-pro",
     "description": "Solar Pro Preview: an advanced large language model (LLM) with 22 billion parameters designed to fit into a single GPU",
-    "pulls": 598300,
-    "pullsDisplay": "598.3K Pulls",
+    "pulls": 599200,
+    "pullsDisplay": "599.2K Pulls",
     "tagsCount": 18,
     "capabilities": [],
     "sizes": [
@@ -3169,8 +3169,8 @@
   {
     "name": "magicoder",
     "description": "\ud83c\udfa9 Magicoder is a family of 7B parameter models trained on 75K synthetic instruction data using OSS-Instruct, a novel approach to enlightening LLMs with open-source code snippets.",
-    "pulls": 594400,
-    "pullsDisplay": "594.4K Pulls",
+    "pulls": 595000,
+    "pullsDisplay": "595K Pulls",
     "tagsCount": 18,
     "capabilities": [],
     "sizes": [
@@ -3185,8 +3185,8 @@
   {
     "name": "notus",
     "description": "A 7B chat model fine-tuned with high-quality data and based on Zephyr.",
-    "pulls": 581100,
-    "pullsDisplay": "581.1K Pulls",
+    "pulls": 581900,
+    "pullsDisplay": "581.9K Pulls",
     "tagsCount": 18,
     "capabilities": [],
     "sizes": [
@@ -3201,8 +3201,8 @@
   {
     "name": "stablelm-zephyr",
     "description": "A lightweight chat model allowing accurate, and responsive output without requiring high-end hardware.",
-    "pulls": 580700,
-    "pullsDisplay": "580.7K Pulls",
+    "pulls": 581600,
+    "pullsDisplay": "581.6K Pulls",
     "tagsCount": 17,
     "capabilities": [],
     "sizes": [
@@ -3217,8 +3217,8 @@
   {
     "name": "falcon2",
     "description": "Falcon2 is an 11B parameters causal decoder-only model built by TII and trained over 5T tokens.",
-    "pulls": 577400,
-    "pullsDisplay": "577.4K Pulls",
+    "pulls": 578200,
+    "pullsDisplay": "578.2K Pulls",
     "tagsCount": 17,
     "capabilities": [],
     "sizes": [
@@ -3233,8 +3233,8 @@
   {
     "name": "notux",
     "description": "A top-performing mixture of experts model, fine-tuned with high-quality data.",
-    "pulls": 576500,
-    "pullsDisplay": "576.5K Pulls",
+    "pulls": 577000,
+    "pullsDisplay": "577K Pulls",
     "tagsCount": 18,
     "capabilities": [],
     "sizes": [
@@ -3249,8 +3249,8 @@
   {
     "name": "bespoke-minicheck",
     "description": "A state-of-the-art fact-checking model developed by Bespoke Labs.",
-    "pulls": 570900,
-    "pullsDisplay": "570.9K Pulls",
+    "pulls": 571400,
+    "pullsDisplay": "571.4K Pulls",
     "tagsCount": 17,
     "capabilities": [],
     "sizes": [
@@ -3265,8 +3265,8 @@
   {
     "name": "ornith-1.5",
     "description": "Chirp Chirp! \ud83d\udc26 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement.",
-    "pulls": 568500,
-    "pullsDisplay": "568.5K Pulls",
+    "pulls": 571000,
+    "pullsDisplay": "571K Pulls",
     "tagsCount": 6,
     "capabilities": [
       "vision",
@@ -3288,8 +3288,8 @@
   {
     "name": "duckdb-nsql",
     "description": "7B parameter text-to-SQL model made by MotherDuck and Numbers Station.",
-    "pulls": 565500,
-    "pullsDisplay": "565.5K Pulls",
+    "pulls": 566000,
+    "pullsDisplay": "566K Pulls",
     "tagsCount": 17,
     "capabilities": [],
     "sizes": [
@@ -3304,8 +3304,8 @@
   {
     "name": "firefunction-v2",
     "description": "An open weights function calling model based on Llama 3, competitive with GPT-4o function calling capabilities.",
-    "pulls": 561200,
-    "pullsDisplay": "561.2K Pulls",
+    "pulls": 561700,
+    "pullsDisplay": "561.7K Pulls",
     "tagsCount": 17,
     "capabilities": [
       "tools"
@@ -3322,8 +3322,8 @@
   {
     "name": "mistrallite",
     "description": "MistralLite is a fine-tuned model based on Mistral with enhanced capabilities of processing long contexts.",
-    "pulls": 560000,
-    "pullsDisplay": "560K Pulls",
+    "pulls": 560500,
+    "pullsDisplay": "560.5K Pulls",
     "tagsCount": 17,
     "capabilities": [],
     "sizes": [
@@ -3338,8 +3338,8 @@
   {
     "name": "minimax-m3",
     "description": "MiniMax M3: Coding & Agentic Frontier. 1M context window.",
-    "pulls": 555600,
-    "pullsDisplay": "555.6K Pulls",
+    "pulls": 556200,
+    "pullsDisplay": "556.2K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -3358,8 +3358,8 @@
   {
     "name": "wizard-vicuna",
     "description": "Wizard Vicuna is a 13B parameter model based on Llama 2 trained by MelodysDreamj.",
-    "pulls": 553300,
-    "pullsDisplay": "553.3K Pulls",
+    "pulls": 553800,
+    "pullsDisplay": "553.8K Pulls",
     "tagsCount": 17,
     "capabilities": [],
     "sizes": [
@@ -3374,8 +3374,8 @@
   {
     "name": "rnj-1",
     "description": "Rnj-1 is a family of 8B parameter open-weight, dense models trained from scratch by Essential AI, optimized for code and STEM with capabilities on par with SOTA open-weight models.",
-    "pulls": 551400,
-    "pullsDisplay": "551.4K Pulls",
+    "pulls": 552200,
+    "pullsDisplay": "552.2K Pulls",
     "tagsCount": 5,
     "capabilities": [
       "tools"
@@ -3392,8 +3392,8 @@
   {
     "name": "deepseek-v4-pro",
     "description": "DeepSeek-V4-Pro is a frontier MoE model with three reasoning modes.",
-    "pulls": 546500,
-    "pullsDisplay": "546.5K Pulls",
+    "pulls": 548000,
+    "pullsDisplay": "548K Pulls",
     "tagsCount": 2,
     "capabilities": [
       "tools",
@@ -3410,8 +3410,8 @@
   {
     "name": "open-orca-platypus2",
     "description": "Merge of the Open Orca OpenChat model and the Garage-bAInd Platypus 2 model. Designed for chat and code generation.",
-    "pulls": 545600,
-    "pullsDisplay": "545.6K Pulls",
+    "pulls": 546100,
+    "pullsDisplay": "546.1K Pulls",
     "tagsCount": 17,
     "capabilities": [],
     "sizes": [
@@ -3424,10 +3424,28 @@
     ]
   },
   {
+    "name": "qwen4",
+    "description": "Qwen 4 is Alibaba&#39;s newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
+    "pulls": 546000,
+    "pullsDisplay": "546K Pulls",
+    "tagsCount": 7,
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "sizes": [],
+    "updated": "3 days ago",
+    "owner": "Qwen4",
+    "ctx": [
+      "1M"
+    ]
+  },
+  {
     "name": "codebooga",
     "description": "A high-performing code instruct model created by merging two existing code models.",
-    "pulls": 537900,
-    "pullsDisplay": "537.9K Pulls",
+    "pulls": 538400,
+    "pullsDisplay": "538.4K Pulls",
     "tagsCount": 16,
     "capabilities": [],
     "sizes": [
@@ -3442,8 +3460,8 @@
   {
     "name": "kimi-k2.6",
     "description": "Kimi K2.6 is an open-source, native multimodal agentic model.",
-    "pulls": 534100,
-    "pullsDisplay": "534.1K Pulls",
+    "pulls": 535400,
+    "pullsDisplay": "535.4K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -3461,8 +3479,8 @@
   {
     "name": "goliath",
     "description": "A language model created by combining two fine-tuned Llama 2 70B models into one.",
-    "pulls": 527500,
-    "pullsDisplay": "527.5K Pulls",
+    "pulls": 528500,
+    "pullsDisplay": "528.5K Pulls",
     "tagsCount": 16,
     "capabilities": [],
     "sizes": [],
@@ -3475,8 +3493,8 @@
   {
     "name": "snowflake-arctic-embed2",
     "description": "Snowflake's frontier embedding model. Arctic Embed 2.0 adds multilingual support.",
-    "pulls": 525000,
-    "pullsDisplay": "525K Pulls",
+    "pulls": 526100,
+    "pullsDisplay": "526.1K Pulls",
     "tagsCount": 3,
     "capabilities": [
       "embedding"
@@ -3493,8 +3511,8 @@
   {
     "name": "medgemma",
     "description": "MedGemma is a collection of Gemma 3 variants that are trained for performance on medical text and image comprehension.",
-    "pulls": 516500,
-    "pullsDisplay": "516.5K Pulls",
+    "pulls": 518000,
+    "pullsDisplay": "518K Pulls",
     "tagsCount": 9,
     "capabilities": [
       "vision"
@@ -3512,8 +3530,8 @@
   {
     "name": "olmo-3",
     "description": "Olmo is a series of Open language models designed to enable the science of language models. These models are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets.",
-    "pulls": 505800,
-    "pullsDisplay": "505.8K Pulls",
+    "pulls": 507000,
+    "pullsDisplay": "507K Pulls",
     "tagsCount": 15,
     "capabilities": [
       "tools",
@@ -3532,8 +3550,8 @@
   {
     "name": "muse-glimmer",
     "description": "Meta&#39;s latest open model built for always-on local agents. 30B parameters, licensed under Apache 2.0 and runs on a single GPU \u2014 tuned for tool use, long tasks, and failure recovery.",
-    "pulls": 503400,
-    "pullsDisplay": "503.4K Pulls",
+    "pulls": 506000,
+    "pullsDisplay": "506K Pulls",
     "tagsCount": 15,
     "capabilities": [
       "vision",
@@ -3552,8 +3570,8 @@
   {
     "name": "granite3.2",
     "description": "Granite-3.2 is a family of long-context AI models from IBM Granite fine-tuned for thinking capabilities.",
-    "pulls": 499100,
-    "pullsDisplay": "499.1K Pulls",
+    "pulls": 500100,
+    "pullsDisplay": "500.1K Pulls",
     "tagsCount": 9,
     "capabilities": [
       "tools"
@@ -3571,8 +3589,8 @@
   {
     "name": "granite-embedding",
     "description": "The IBM Granite Embedding 30M and 278M models models are text-only dense biencoder embedding models, with 30M available in English only and 278M serving multilingual use cases.",
-    "pulls": 461200,
-    "pullsDisplay": "461.2K Pulls",
+    "pulls": 462800,
+    "pullsDisplay": "462.8K Pulls",
     "tagsCount": 6,
     "capabilities": [
       "embedding"
@@ -3590,8 +3608,8 @@
   {
     "name": "sailor2",
     "description": "Sailor2 are multilingual language models made for South-East Asia. Available in 1B, 8B, and 20B parameter sizes.",
-    "pulls": 454900,
-    "pullsDisplay": "454.9K Pulls",
+    "pulls": 455500,
+    "pullsDisplay": "455.5K Pulls",
     "tagsCount": 13,
     "capabilities": [],
     "sizes": [
@@ -3608,8 +3626,8 @@
   {
     "name": "mistral-medium-3.5",
     "description": "Mistral Medium 3.5 is the first flagship model merging instruction-following, reasoning, and coding.",
-    "pulls": 453700,
-    "pullsDisplay": "453.7K Pulls",
+    "pulls": 454300,
+    "pullsDisplay": "454.3K Pulls",
     "tagsCount": 5,
     "capabilities": [
       "vision",
@@ -3628,8 +3646,8 @@
   {
     "name": "r1-1776",
     "description": "A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity.",
-    "pulls": 447800,
-    "pullsDisplay": "447.8K Pulls",
+    "pulls": 448300,
+    "pullsDisplay": "448.3K Pulls",
     "tagsCount": 9,
     "capabilities": [],
     "sizes": [
@@ -3646,8 +3664,8 @@
   {
     "name": "glm-5.3",
     "description": "Z.ai&#39;s flagship model and the most capable open-weights model for coding, with major gains on long-horizon agentic tasks.",
-    "pulls": 443500,
-    "pullsDisplay": "443.5K Pulls",
+    "pulls": 446900,
+    "pullsDisplay": "446.9K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "tools",
@@ -3664,8 +3682,8 @@
   {
     "name": "tulu3",
     "description": "T\u00fclu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes by Allen AI.",
-    "pulls": 442600,
-    "pullsDisplay": "442.6K Pulls",
+    "pulls": 443400,
+    "pullsDisplay": "443.4K Pulls",
     "tagsCount": 9,
     "capabilities": [],
     "sizes": [
@@ -3681,8 +3699,8 @@
   {
     "name": "lfm2.5",
     "description": "LFM2.5-8B-A1B, an edge model built for fast, reliable tool calling on consumer hardware.",
-    "pulls": 431000,
-    "pullsDisplay": "431K Pulls",
+    "pulls": 433800,
+    "pullsDisplay": "433.8K Pulls",
     "tagsCount": 10,
     "capabilities": [
       "tools",
@@ -3702,8 +3720,8 @@
   {
     "name": "dbrx",
     "description": "DBRX is an open, general-purpose LLM created by Databricks.",
-    "pulls": 399100,
-    "pullsDisplay": "399.1K Pulls",
+    "pulls": 399700,
+    "pullsDisplay": "399.7K Pulls",
     "tagsCount": 7,
     "capabilities": [],
     "sizes": [
@@ -3718,8 +3736,8 @@
   {
     "name": "devstral-2",
     "description": "123B model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
-    "pulls": 397700,
-    "pullsDisplay": "397.7K Pulls",
+    "pulls": 398600,
+    "pullsDisplay": "398.6K Pulls",
     "tagsCount": 5,
     "capabilities": [
       "tools"
@@ -3727,7 +3745,7 @@
     "sizes": [
       "123b"
     ],
-    "updated": "11 months ago",
+    "updated": "12 months ago",
     "owner": "Devstral",
     "ctx": [
       "256K"
@@ -3736,8 +3754,8 @@
   {
     "name": "glm-5.2",
     "description": "GLM-5.2 is Z.ai's flagship model for the era of long-horizon tasks.",
-    "pulls": 396000,
-    "pullsDisplay": "396K Pulls",
+    "pulls": 396500,
+    "pullsDisplay": "396.5K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "tools",
@@ -3752,28 +3770,10 @@
     ]
   },
   {
-    "name": "qwen4",
-    "description": "Qwen 4 is Alibaba&#39;s newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
-    "pulls": 388400,
-    "pullsDisplay": "388.4K Pulls",
-    "tagsCount": 7,
-    "capabilities": [
-      "vision",
-      "tools",
-      "thinking"
-    ],
-    "sizes": [],
-    "updated": "2 days ago",
-    "owner": "Qwen4",
-    "ctx": [
-      "1M"
-    ]
-  },
-  {
     "name": "granite4.2",
     "description": "IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, thinking and structured JSON output. Released under Apache 2.0 license.",
-    "pulls": 372500,
-    "pullsDisplay": "372.5K Pulls",
+    "pulls": 377600,
+    "pullsDisplay": "377.6K Pulls",
     "tagsCount": 49,
     "capabilities": [],
     "sizes": [
@@ -3790,8 +3790,8 @@
   {
     "name": "command-r7b",
     "description": "The smallest model in Cohere&#39;s R series delivers top-tier speed, efficiency, and quality to build powerful AI applications on commodity GPUs and edge devices.",
-    "pulls": 370600,
-    "pullsDisplay": "370.6K Pulls",
+    "pulls": 371300,
+    "pullsDisplay": "371.3K Pulls",
     "tagsCount": 5,
     "capabilities": [
       "tools"
@@ -3808,8 +3808,8 @@
   {
     "name": "granite3-guardian",
     "description": "The IBM Granite Guardian 3.0 2B and 8B models are designed to detect risks in prompts and/or responses.",
-    "pulls": 367000,
-    "pullsDisplay": "367K Pulls",
+    "pulls": 367600,
+    "pullsDisplay": "367.6K Pulls",
     "tagsCount": 10,
     "capabilities": [],
     "sizes": [
@@ -3825,8 +3825,8 @@
   {
     "name": "alfred",
     "description": "A robust conversational model designed to be used for both chat and instruct use cases.",
-    "pulls": 365100,
-    "pullsDisplay": "365.1K Pulls",
+    "pulls": 365900,
+    "pullsDisplay": "365.9K Pulls",
     "tagsCount": 7,
     "capabilities": [],
     "sizes": [
@@ -3839,10 +3839,28 @@
     ]
   },
   {
+    "name": "inkling-2-mini",
+    "description": "Thinking Machines&#39; small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
+    "pulls": 348600,
+    "pullsDisplay": "348.6K Pulls",
+    "tagsCount": 5,
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "sizes": [],
+    "updated": "2 days ago",
+    "owner": "Inkling",
+    "ctx": [
+      "1M"
+    ]
+  },
+  {
     "name": "phi4-mini-reasoning",
     "description": "Phi 4 mini reasoning is a lightweight open model that balances efficiency with advanced reasoning ability.",
-    "pulls": 344700,
-    "pullsDisplay": "344.7K Pulls",
+    "pulls": 345500,
+    "pullsDisplay": "345.5K Pulls",
     "tagsCount": 5,
     "capabilities": [],
     "sizes": [
@@ -3857,8 +3875,8 @@
   {
     "name": "olmo-3.1",
     "description": "Olmo is a series of Open language models designed to enable the science of language models. These models are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets.",
-    "pulls": 333500,
-    "pullsDisplay": "333.5K Pulls",
+    "pulls": 334300,
+    "pullsDisplay": "334.3K Pulls",
     "tagsCount": 10,
     "capabilities": [
       "tools",
@@ -3874,28 +3892,10 @@
     ]
   },
   {
-    "name": "inkling-2-mini",
-    "description": "Thinking Machines&#39; small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
-    "pulls": 329600,
-    "pullsDisplay": "329.6K Pulls",
-    "tagsCount": 5,
-    "capabilities": [
-      "vision",
-      "tools",
-      "thinking"
-    ],
-    "sizes": [],
-    "updated": "yesterday",
-    "owner": "Inkling",
-    "ctx": [
-      "1M"
-    ]
-  },
-  {
     "name": "deepseek-v4.1-flash",
     "description": "Designed for greater capability, faster inference, higher throughput, and scaling to larger models.",
-    "pulls": 327700,
-    "pullsDisplay": "327.7K Pulls",
+    "pulls": 330200,
+    "pullsDisplay": "330.2K Pulls",
     "tagsCount": 2,
     "capabilities": [
       "vision",
@@ -3913,8 +3913,8 @@
   {
     "name": "qwen3.8-flash-next",
     "description": "This experimental preview of the architecture that will underpin Qwen4.",
-    "pulls": 325500,
-    "pullsDisplay": "325.5K Pulls",
+    "pulls": 327000,
+    "pullsDisplay": "327K Pulls",
     "tagsCount": 6,
     "capabilities": [
       "vision",
@@ -3931,8 +3931,8 @@
   {
     "name": "deepseek-v2.5",
     "description": "An upgraded version of DeekSeek-V2  that integrates the general and coding abilities of both DeepSeek-V2-Chat and DeepSeek-Coder-V2-Instruct.",
-    "pulls": 325100,
-    "pullsDisplay": "325.1K Pulls",
+    "pulls": 325700,
+    "pullsDisplay": "325.7K Pulls",
     "tagsCount": 7,
     "capabilities": [],
     "sizes": [
@@ -3947,8 +3947,8 @@
   {
     "name": "bge-large",
     "description": "Embedding model from BAAI mapping texts to vectors.",
-    "pulls": 320000,
-    "pullsDisplay": "320K Pulls",
+    "pulls": 320600,
+    "pullsDisplay": "320.6K Pulls",
     "tagsCount": 3,
     "capabilities": [
       "embedding"
@@ -3965,8 +3965,8 @@
   {
     "name": "smallthinker",
     "description": "A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model.",
-    "pulls": 289900,
-    "pullsDisplay": "289.9K Pulls",
+    "pulls": 290500,
+    "pullsDisplay": "290.5K Pulls",
     "tagsCount": 5,
     "capabilities": [],
     "sizes": [
@@ -3981,8 +3981,8 @@
   {
     "name": "kimi-k2.7-code",
     "description": "Kimi K2.7 Code is Moonshot AI's coding-focused agentic model.",
-    "pulls": 276000,
-    "pullsDisplay": "276K Pulls",
+    "pulls": 276500,
+    "pullsDisplay": "276.5K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -4000,8 +4000,8 @@
   {
     "name": "bonsai-2",
     "description": "Bonsai 2 from Prism ML is a family of vision models built for ternary weights \u2013 smaller models with close to full-precision quality.",
-    "pulls": 262200,
-    "pullsDisplay": "262.2K Pulls",
+    "pulls": 266100,
+    "pullsDisplay": "266.1K Pulls",
     "tagsCount": 9,
     "capabilities": [
       "vision",
@@ -4021,47 +4021,10 @@
     ]
   },
   {
-    "name": "command-a",
-    "description": "111 billion parameter model optimized for demanding enterprises that require fast, secure, and high-quality AI",
-    "pulls": 262200,
-    "pullsDisplay": "262.2K Pulls",
-    "tagsCount": 5,
-    "capabilities": [
-      "tools"
-    ],
-    "sizes": [
-      "111b"
-    ],
-    "updated": "1 year ago",
-    "owner": "Cohere",
-    "ctx": [
-      "16K"
-    ]
-  },
-  {
-    "name": "glm-5.3-flash",
-    "description": "Z.ai&#39;s first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
-    "pulls": 259700,
-    "pullsDisplay": "259.7K Pulls",
-    "tagsCount": 1,
-    "capabilities": [
-      "vision",
-      "tools",
-      "thinking",
-      "cloud"
-    ],
-    "sizes": [],
-    "updated": "3 months ago",
-    "owner": "Glm",
-    "ctx": [
-      "1M"
-    ]
-  },
-  {
     "name": "embeddinggemma-2",
     "description": "EmbeddingGemma 2 is a multimodal embedding model from Google built on the Gemma 4 architecture.",
-    "pulls": 257200,
-    "pullsDisplay": "257.2K Pulls",
+    "pulls": 266100,
+    "pullsDisplay": "266.1K Pulls",
     "tagsCount": 21,
     "capabilities": [
       "vision",
@@ -4081,10 +4044,47 @@
     ]
   },
   {
+    "name": "command-a",
+    "description": "111 billion parameter model optimized for demanding enterprises that require fast, secure, and high-quality AI",
+    "pulls": 262800,
+    "pullsDisplay": "262.8K Pulls",
+    "tagsCount": 5,
+    "capabilities": [
+      "tools"
+    ],
+    "sizes": [
+      "111b"
+    ],
+    "updated": "1 year ago",
+    "owner": "Cohere",
+    "ctx": [
+      "16K"
+    ]
+  },
+  {
+    "name": "glm-5.3-flash",
+    "description": "Z.ai&#39;s first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
+    "pulls": 261400,
+    "pullsDisplay": "261.4K Pulls",
+    "tagsCount": 1,
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking",
+      "cloud"
+    ],
+    "sizes": [],
+    "updated": "3 months ago",
+    "owner": "Glm",
+    "ctx": [
+      "1M"
+    ]
+  },
+  {
     "name": "cogito-2.1",
     "description": "The Cogito v2.1 LLMs are instruction tuned generative models. All models are released under MIT license for commercial use.",
-    "pulls": 256500,
-    "pullsDisplay": "256.5K Pulls",
+    "pulls": 257300,
+    "pullsDisplay": "257.3K Pulls",
     "tagsCount": 5,
     "capabilities": [],
     "sizes": [
@@ -4099,8 +4099,8 @@
   {
     "name": "medgemma1.5",
     "description": "MedGemma 1.5 4B is an updated version of the MedGemma 4B model.",
-    "pulls": 254200,
-    "pullsDisplay": "254.2K Pulls",
+    "pulls": 255300,
+    "pullsDisplay": "255.3K Pulls",
     "tagsCount": 5,
     "capabilities": [
       "vision"
@@ -4117,8 +4117,8 @@
   {
     "name": "functiongemma",
     "description": "FunctionGemma is a specialized version of Google&#39;s Gemma 3 270M model fine-tuned explicitly for function calling.",
-    "pulls": 242700,
-    "pullsDisplay": "242.7K Pulls",
+    "pulls": 243800,
+    "pullsDisplay": "243.8K Pulls",
     "tagsCount": 4,
     "capabilities": [
       "tools"
@@ -4135,8 +4135,8 @@
   {
     "name": "marco-o1",
     "description": "An open large reasoning model for real-world solutions by the Alibaba International Digital Commerce Group (AIDC-AI).",
-    "pulls": 240500,
-    "pullsDisplay": "240.5K Pulls",
+    "pulls": 241100,
+    "pullsDisplay": "241.1K Pulls",
     "tagsCount": 5,
     "capabilities": [],
     "sizes": [
@@ -4151,8 +4151,8 @@
   {
     "name": "command-r7b-arabic",
     "description": "A new state-of-the-art version of the lightweight Command R7B model that excels in advanced Arabic language capabilities for enterprises in the Middle East and Northern Africa.",
-    "pulls": 223700,
-    "pullsDisplay": "223.7K Pulls",
+    "pulls": 224000,
+    "pullsDisplay": "224K Pulls",
     "tagsCount": 5,
     "capabilities": [
       "tools"
@@ -4169,8 +4169,8 @@
   {
     "name": "laguna-s-2.1",
     "description": "Our most capable model to date, designed for long-horizon work. 70.2% on Terminal-Bench 2.1 at 118B-A8B.",
-    "pulls": 216900,
-    "pullsDisplay": "216.9K Pulls",
+    "pulls": 218100,
+    "pullsDisplay": "218.1K Pulls",
     "tagsCount": 8,
     "capabilities": [
       "tools",
@@ -4187,8 +4187,8 @@
   {
     "name": "ripple-preview",
     "description": "65B dense model built for agentic coding, with up to 1M tokens of context.",
-    "pulls": 215400,
-    "pullsDisplay": "215.4K Pulls",
+    "pulls": 216800,
+    "pullsDisplay": "216.8K Pulls",
     "tagsCount": 7,
     "capabilities": [
       "tools",
@@ -4206,8 +4206,8 @@
   {
     "name": "mimo-v2.6",
     "description": "MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo\u2019s 9B model for code and agent workflows",
-    "pulls": 210500,
-    "pullsDisplay": "210.5K Pulls",
+    "pulls": 213600,
+    "pullsDisplay": "213.6K Pulls",
     "tagsCount": 8,
     "capabilities": [
       "vision",
@@ -4226,8 +4226,8 @@
   {
     "name": "tev1",
     "description": "A 4B decision model from Together AI for fast classification.",
-    "pulls": 209900,
-    "pullsDisplay": "209.9K Pulls",
+    "pulls": 213300,
+    "pullsDisplay": "213.3K Pulls",
     "tagsCount": 13,
     "capabilities": [
       "tools",
@@ -4246,8 +4246,8 @@
   {
     "name": "nemotron-cascade-2",
     "description": "An open 30B MoE model from NVIDIA with 3B activated parameters that delivers strong reasoning and agentic capabilities.",
-    "pulls": 197100,
-    "pullsDisplay": "197.1K Pulls",
+    "pulls": 198600,
+    "pullsDisplay": "198.6K Pulls",
     "tagsCount": 9,
     "capabilities": [
       "tools",
@@ -4265,8 +4265,8 @@
   {
     "name": "phonon",
     "description": "Phonon is Gradium\u2019s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps.",
-    "pulls": 191000,
-    "pullsDisplay": "191K Pulls",
+    "pulls": 193100,
+    "pullsDisplay": "193.1K Pulls",
     "tagsCount": 14,
     "capabilities": [],
     "sizes": [],
@@ -4279,8 +4279,8 @@
   {
     "name": "gpt-oss-safeguard",
     "description": "gpt-oss-safeguard-20b and gpt-oss-safeguard-120b are safety reasoning models built-upon gpt-oss",
-    "pulls": 190100,
-    "pullsDisplay": "190.1K Pulls",
+    "pulls": 190800,
+    "pullsDisplay": "190.8K Pulls",
     "tagsCount": 3,
     "capabilities": [
       "tools",
@@ -4297,30 +4297,10 @@
     ]
   },
   {
-    "name": "laguna-xs-2.1",
-    "description": "Laguna XS 2.1 is a 33B total parameter MoE model for agentic coding",
-    "pulls": 174200,
-    "pullsDisplay": "174.2K Pulls",
-    "tagsCount": 7,
-    "capabilities": [
-      "tools",
-      "thinking"
-    ],
-    "sizes": [
-      "33B",
-      "3B"
-    ],
-    "updated": "3 months ago",
-    "owner": "Laguna",
-    "ctx": [
-      "256K"
-    ]
-  },
-  {
     "name": "d3",
     "description": "Turn text, structured data, and images into scored choices, yes/no answers, and ratings.",
-    "pulls": 170200,
-    "pullsDisplay": "170.2K Pulls",
+    "pulls": 175600,
+    "pullsDisplay": "175.6K Pulls",
     "tagsCount": 16,
     "capabilities": [
       "vision"
@@ -4338,10 +4318,30 @@
     ]
   },
   {
+    "name": "laguna-xs-2.1",
+    "description": "Laguna XS 2.1 is a 33B total parameter MoE model for agentic coding",
+    "pulls": 175300,
+    "pullsDisplay": "175.3K Pulls",
+    "tagsCount": 7,
+    "capabilities": [
+      "tools",
+      "thinking"
+    ],
+    "sizes": [
+      "33B",
+      "3B"
+    ],
+    "updated": "3 months ago",
+    "owner": "Laguna",
+    "ctx": [
+      "256K"
+    ]
+  },
+  {
     "name": "nemotron-3-ultra",
     "description": "NVIDIA Nemotron 3 Ultra is built for high-throughput reasoning and long-running agent workflows.",
-    "pulls": 165800,
-    "pullsDisplay": "165.8K Pulls",
+    "pulls": 166500,
+    "pullsDisplay": "166.5K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "tools",
@@ -4358,8 +4358,8 @@
   {
     "name": "clef",
     "description": "Clef is a 27B multimodal model created by Cloudflare that turns a state and a schema of typed questions into decisions.",
-    "pulls": 156500,
-    "pullsDisplay": "156.5K Pulls",
+    "pulls": 158600,
+    "pullsDisplay": "158.6K Pulls",
     "tagsCount": 9,
     "capabilities": [
       "vision",
@@ -4378,8 +4378,8 @@
   {
     "name": "lfm3",
     "description": "LFM3-1.7B is a tri-hybrid model for local agents and specialized applications.",
-    "pulls": 149200,
-    "pullsDisplay": "149.2K Pulls",
+    "pulls": 151900,
+    "pullsDisplay": "151.9K Pulls",
     "tagsCount": 9,
     "capabilities": [
       "tools",
@@ -4397,8 +4397,8 @@
   {
     "name": "strands-decider",
     "description": "A 2B decision model from Strands Agents for fast classification, routing, and scoring.",
-    "pulls": 144200,
-    "pullsDisplay": "144.2K Pulls",
+    "pulls": 145000,
+    "pullsDisplay": "145K Pulls",
     "tagsCount": 5,
     "capabilities": [],
     "sizes": [
@@ -4413,8 +4413,8 @@
   {
     "name": "flint",
     "description": "Flint is a 39.8 billion-parameter mixture-of-experts model from Recursive, built for coding agents.",
-    "pulls": 137300,
-    "pullsDisplay": "137.3K Pulls",
+    "pulls": 138700,
+    "pullsDisplay": "138.7K Pulls",
     "tagsCount": 7,
     "capabilities": [
       "tools",
@@ -4432,8 +4432,8 @@
   {
     "name": "kimi-k3",
     "description": "Kimi K3 is an open-weight, native multimodal agentic model and our most capable model to date.",
-    "pulls": 133300,
-    "pullsDisplay": "133.3K Pulls",
+    "pulls": 133900,
+    "pullsDisplay": "133.9K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -4451,8 +4451,8 @@
   {
     "name": "nimble",
     "description": "A 9B decision model from Bespoke Labs for fast, typed classification.",
-    "pulls": 127400,
-    "pullsDisplay": "127.4K Pulls",
+    "pulls": 130100,
+    "pullsDisplay": "130.1K Pulls",
     "tagsCount": 8,
     "capabilities": [
       "tools",
@@ -4470,8 +4470,8 @@
   {
     "name": "minicpm-v4.6",
     "description": "A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Phone",
-    "pulls": 122400,
-    "pullsDisplay": "122.4K Pulls",
+    "pulls": 123900,
+    "pullsDisplay": "123.9K Pulls",
     "tagsCount": 13,
     "capabilities": [
       "vision"
@@ -4488,8 +4488,8 @@
   {
     "name": "clef-flash",
     "description": "Clef-Flash is a 9B multimodal model that turns a state and a schema of typed questions into decisions.",
-    "pulls": 117100,
-    "pullsDisplay": "117.1K Pulls",
+    "pulls": 119900,
+    "pullsDisplay": "119.9K Pulls",
     "tagsCount": 5,
     "capabilities": [
       "vision"
@@ -4507,8 +4507,8 @@
   {
     "name": "d1",
     "description": "d1 is a 3B decision model from Liquid AI, built on LFM2.5-VL-3B",
-    "pulls": 112900,
-    "pullsDisplay": "112.9K Pulls",
+    "pulls": 117500,
+    "pullsDisplay": "117.5K Pulls",
     "tagsCount": 7,
     "capabilities": [
       "vision"
@@ -4527,8 +4527,8 @@
   {
     "name": "nemotron-3.5-bolt",
     "description": "Nemotron 3.5 Bolt is NVIDIA\u2019s compact vision-language model for local coding, reasoning, and tool use.",
-    "pulls": 112700,
-    "pullsDisplay": "112.7K Pulls",
+    "pulls": 115100,
+    "pullsDisplay": "115.1K Pulls",
     "tagsCount": 10,
     "capabilities": [
       "vision",
@@ -4549,8 +4549,8 @@
   {
     "name": "north-mini-code-1.0",
     "description": "North Mini Code is Cohere&#39;s first model for developers \u2014 a 30B Mixture-of-Experts model with 3B active parameters, built for agentic software engineering.",
-    "pulls": 106700,
-    "pullsDisplay": "106.7K Pulls",
+    "pulls": 107600,
+    "pullsDisplay": "107.6K Pulls",
     "tagsCount": 7,
     "capabilities": [
       "tools",
@@ -4566,8 +4566,8 @@
   {
     "name": "lfm3-omni",
     "description": "a single end-to-end model that understands text, images, video and audio, and answers in text and speech",
-    "pulls": 105800,
-    "pullsDisplay": "105.8K Pulls",
+    "pulls": 107200,
+    "pullsDisplay": "107.2K Pulls",
     "tagsCount": 8,
     "capabilities": [
       "vision",
@@ -4586,8 +4586,8 @@
   {
     "name": "autotrust-jev",
     "description": "AutoTrust\u2019s decision models return choices, yes/no probabilities, and ratings for the questions you supply",
-    "pulls": 104500,
-    "pullsDisplay": "104.5K Pulls",
+    "pulls": 106500,
+    "pullsDisplay": "106.5K Pulls",
     "tagsCount": 11,
     "capabilities": [
       "vision"
@@ -4605,8 +4605,8 @@
   {
     "name": "d1-omni",
     "description": "d1-omni is a multimodal 600M decision model from Liquid AI",
-    "pulls": 96100,
-    "pullsDisplay": "96.1K Pulls",
+    "pulls": 99200,
+    "pullsDisplay": "99.2K Pulls",
     "tagsCount": 8,
     "capabilities": [
       "vision",
@@ -4625,8 +4625,8 @@
   {
     "name": "minicpm-v4.5",
     "description": "A GPT-4o Level MLLM for Single Image, Multi Image and High-FPS Video Understanding on Your Phone",
-    "pulls": 93100,
-    "pullsDisplay": "93.1K Pulls",
+    "pulls": 94000,
+    "pullsDisplay": "94K Pulls",
     "tagsCount": 13,
     "capabilities": [
       "vision"
@@ -4641,28 +4641,10 @@
     ]
   },
   {
-    "name": "beam",
-    "description": "Beam is an open model by Reflection designed to deliver strong performance for areas such as agentic tool use, coding and general reasoning with an emphasis on token efficient usage.",
-    "pulls": 86300,
-    "pullsDisplay": "86.3K Pulls",
-    "tagsCount": 1,
-    "capabilities": [
-      "tools",
-      "thinking",
-      "cloud"
-    ],
-    "sizes": [],
-    "updated": "1 month ago",
-    "owner": "Beam",
-    "ctx": [
-      "1M"
-    ]
-  },
-  {
     "name": "lfm3-vl",
     "description": "LFM3-VL-2B is a vision-language model for on-device visual understanding.",
-    "pulls": 85900,
-    "pullsDisplay": "85.9K Pulls",
+    "pulls": 87400,
+    "pullsDisplay": "87.4K Pulls",
     "tagsCount": 9,
     "capabilities": [
       "vision",
@@ -4679,10 +4661,28 @@
     ]
   },
   {
+    "name": "beam",
+    "description": "Beam is an open model by Reflection designed to deliver strong performance for areas such as agentic tool use, coding and general reasoning with an emphasis on token efficient usage.",
+    "pulls": 86800,
+    "pullsDisplay": "86.8K Pulls",
+    "tagsCount": 1,
+    "capabilities": [
+      "tools",
+      "thinking",
+      "cloud"
+    ],
+    "sizes": [],
+    "updated": "1 month ago",
+    "owner": "Beam",
+    "ctx": [
+      "1M"
+    ]
+  },
+  {
     "name": "pplx-decider-flash",
     "description": "pplx-decider-flash is a 4B decision model from Perplexity, built on Qwen3.5-4B",
-    "pulls": 74200,
-    "pullsDisplay": "74.2K Pulls",
+    "pulls": 75300,
+    "pullsDisplay": "75.3K Pulls",
     "tagsCount": 5,
     "capabilities": [
       "vision"
@@ -4699,8 +4699,8 @@
   {
     "name": "lfm3-audio",
     "description": "LFM3-Audio-2B is a compact, fully featured audio model.",
-    "pulls": 72600,
-    "pullsDisplay": "72.6K Pulls",
+    "pulls": 74000,
+    "pullsDisplay": "74K Pulls",
     "tagsCount": 8,
     "capabilities": [
       "vision",
@@ -4719,8 +4719,8 @@
   {
     "name": "pplx-decider",
     "description": "pplx-decider is a 27B decision model from Perplexity, fine-tuned from Qwen3.8-27B",
-    "pulls": 67100,
-    "pullsDisplay": "67.1K Pulls",
+    "pulls": 69400,
+    "pullsDisplay": "69.4K Pulls",
     "tagsCount": 6,
     "capabilities": [
       "vision"
@@ -4737,8 +4737,8 @@
   {
     "name": "minimax-m3.1-flash",
     "description": "As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while making online inference nearly three times faster and reducing usage costs by 70%.",
-    "pulls": 64700,
-    "pullsDisplay": "64.7K Pulls",
+    "pulls": 65300,
+    "pullsDisplay": "65.3K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -4756,8 +4756,8 @@
   {
     "name": "granite4.1-guardian",
     "description": "Granite Guardian 4.1 is a specialized safety and judging model from IBM Research that evaluates whether LLM prompts and responses meet specified harm criteria.",
-    "pulls": 63200,
-    "pullsDisplay": "63.2K Pulls",
+    "pulls": 64200,
+    "pullsDisplay": "64.2K Pulls",
     "tagsCount": 16,
     "capabilities": [
       "tools",
@@ -4775,8 +4775,8 @@
   {
     "name": "kev",
     "description": "Kev scores answers to structured questions about a supplied text state in a single forward pass.",
-    "pulls": 60200,
-    "pullsDisplay": "60.2K Pulls",
+    "pulls": 61500,
+    "pullsDisplay": "61.5K Pulls",
     "tagsCount": 16,
     "capabilities": [],
     "sizes": [],
@@ -4787,28 +4787,10 @@
     ]
   },
   {
-    "name": "laguna-xs.2",
-    "description": "Laguna XS.2 is a 33B total parameter Mixture-of-Experts model with 3B activated parameters per token designed for agentic coding and long-horizon work on a local machine.",
-    "pulls": 60000,
-    "pullsDisplay": "60K Pulls",
-    "tagsCount": 7,
-    "capabilities": [
-      "tools",
-      "thinking"
-    ],
-    "sizes": [],
-    "updated": "4 months ago",
-    "owner": "Laguna",
-    "ctx": [
-      "128K",
-      "256K"
-    ]
-  },
-  {
     "name": "nemotron-3.5-super",
     "description": "Nemotron 3.5 Super is NVIDIA\u2019s vision-language model for coding, reasoning, tool use, and document understanding",
-    "pulls": 59800,
-    "pullsDisplay": "59.8K Pulls",
+    "pulls": 61100,
+    "pullsDisplay": "61.1K Pulls",
     "tagsCount": 9,
     "capabilities": [
       "vision",
@@ -4825,10 +4807,28 @@
     ]
   },
   {
+    "name": "laguna-xs.2",
+    "description": "Laguna XS.2 is a 33B total parameter Mixture-of-Experts model with 3B activated parameters per token designed for agentic coding and long-horizon work on a local machine.",
+    "pulls": 60900,
+    "pullsDisplay": "60.9K Pulls",
+    "tagsCount": 7,
+    "capabilities": [
+      "tools",
+      "thinking"
+    ],
+    "sizes": [],
+    "updated": "4 months ago",
+    "owner": "Laguna",
+    "ctx": [
+      "128K",
+      "256K"
+    ]
+  },
+  {
     "name": "laya",
     "description": "Laya is a 421M decision model from Convai Innovations, fine-tuned from ModernBERT-large.",
-    "pulls": 48200,
-    "pullsDisplay": "48.2K Pulls",
+    "pulls": 50700,
+    "pullsDisplay": "50.7K Pulls",
     "tagsCount": 7,
     "capabilities": [
       "embedding"
@@ -4845,8 +4845,8 @@
   {
     "name": "nimble-v3",
     "description": "A 9B decision model from Bespoke Labs for fast classification, routing, and scoring.",
-    "pulls": 47500,
-    "pullsDisplay": "47.5K Pulls",
+    "pulls": 48500,
+    "pullsDisplay": "48.5K Pulls",
     "tagsCount": 8,
     "capabilities": [
       "tools",
@@ -4864,8 +4864,8 @@
   {
     "name": "mistral-large-4",
     "description": "Mistral Large 4 is Mistral&#39;s open-weight, general-purpose multimodal model. Its granular Mixture-of-Experts design activates 52B of 1.05T total parameters, with a 1.6B vision encoder handling images.",
-    "pulls": 44400,
-    "pullsDisplay": "44.4K Pulls",
+    "pulls": 45100,
+    "pullsDisplay": "45.1K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -4883,8 +4883,8 @@
   {
     "name": "kimi-k3.1-pro",
     "description": "Kimi K3.1 Pro is an open-weight, natively multimodal agentic model and our most capable 3T-class model to date, with a 1M-token context window and major gains in coding, 3D creation, financial research, and factual accuracy.",
-    "pulls": 41900,
-    "pullsDisplay": "41.9K Pulls",
+    "pulls": 42900,
+    "pullsDisplay": "42.9K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -4902,8 +4902,8 @@
   {
     "name": "muse-spark-open",
     "description": "Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning.",
-    "pulls": 31000,
-    "pullsDisplay": "31K Pulls",
+    "pulls": 31500,
+    "pullsDisplay": "31.5K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -4919,10 +4919,33 @@
     ]
   },
   {
+    "name": "medgemma2",
+    "description": "Google&#39;s most advanced open model for health AI, built for real-world clinical workflows.",
+    "pulls": 22000,
+    "pullsDisplay": "22K Pulls",
+    "tagsCount": 18,
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking",
+      "audio"
+    ],
+    "sizes": [
+      "e4b",
+      "26b"
+    ],
+    "updated": "4 days ago",
+    "owner": "Medgemma2",
+    "ctx": [
+      "128K",
+      "256K"
+    ]
+  },
+  {
     "name": "mimo-v2.6-flash",
     "description": "Xiaomi&#39;s efficiency-balanced MiMo-V2.6 checkpoint, with 309B total parameters, 15B active, omnimodal input, and a 1M token context.",
-    "pulls": 17200,
-    "pullsDisplay": "17.2K Pulls",
+    "pulls": 17700,
+    "pullsDisplay": "17.7K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -4938,33 +4961,10 @@
     ]
   },
   {
-    "name": "medgemma2",
-    "description": "Google&#39;s most advanced open model for health AI, built for real-world clinical workflows.",
-    "pulls": 16800,
-    "pullsDisplay": "16.8K Pulls",
-    "tagsCount": 18,
-    "capabilities": [
-      "vision",
-      "tools",
-      "thinking",
-      "audio"
-    ],
-    "sizes": [
-      "e4b",
-      "26b"
-    ],
-    "updated": "3 days ago",
-    "owner": "Medgemma2",
-    "ctx": [
-      "128K",
-      "256K"
-    ]
-  },
-  {
     "name": "inkling-2-small",
     "description": "594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work.",
-    "pulls": 16200,
-    "pullsDisplay": "16.2K Pulls",
+    "pulls": 16800,
+    "pullsDisplay": "16.8K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -4982,8 +4982,8 @@
   {
     "name": "mimo-v2.6-pro",
     "description": "Xiaomi&#39;s flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context.",
-    "pulls": 16100,
-    "pullsDisplay": "16.1K Pulls",
+    "pulls": 16600,
+    "pullsDisplay": "16.6K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -5001,15 +5001,15 @@
   {
     "name": "flint-1.1",
     "description": "Recursive&#39;s mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
-    "pulls": 9955,
-    "pullsDisplay": "9,955 Pulls",
+    "pulls": 12300,
+    "pullsDisplay": "12.3K Pulls",
     "tagsCount": 7,
     "capabilities": [
       "tools",
       "thinking"
     ],
     "sizes": [],
-    "updated": "3 days ago",
+    "updated": "4 days ago",
     "owner": "Flint",
     "ctx": [
       "256K"
@@ -5018,8 +5018,8 @@
   {
     "name": "hy4",
     "description": "Tencent&#39;s flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.",
-    "pulls": 9712,
-    "pullsDisplay": "9,712 Pulls",
+    "pulls": 10300,
+    "pullsDisplay": "10.3K Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -5037,8 +5037,8 @@
   {
     "name": "glm-5.4",
     "description": "GLM-5.4 is Z.ai\u2019s new flagship model built on a Loop Transformer architecture.",
-    "pulls": 6784,
-    "pullsDisplay": "6,784 Pulls",
+    "pulls": 8340,
+    "pullsDisplay": "8,340 Pulls",
     "tagsCount": 1,
     "capabilities": [
       "vision",
@@ -5047,7 +5047,7 @@
       "cloud"
     ],
     "sizes": [],
-    "updated": "4 days ago",
+    "updated": "5 days ago",
     "owner": "Glm",
     "ctx": [
       "1M"
@@ -5056,8 +5056,8 @@
   {
     "name": "molmo3",
     "description": "Ai2&#39;s fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
-    "pulls": 4643,
-    "pullsDisplay": "4,643 Pulls",
+    "pulls": 6679,
+    "pullsDisplay": "6,679 Pulls",
     "tagsCount": 7,
     "capabilities": [
       "vision"
@@ -5066,7 +5066,7 @@
       "4b",
       "8b"
     ],
-    "updated": "2 days ago",
+    "updated": "3 days ago",
     "owner": "Molmo3",
     "ctx": [
       "16K"
@@ -5075,8 +5075,8 @@
   {
     "name": "ergo",
     "description": "Amazon&#39;s frontier open-weights model for software engineering and agentic workflows.",
-    "pulls": 3230,
-    "pullsDisplay": "3,230 Pulls",
+    "pulls": 4193,
+    "pullsDisplay": "4,193 Pulls",
     "tagsCount": 1,
     "capabilities": [
       "tools",
@@ -5084,7 +5084,7 @@
       "cloud"
     ],
     "sizes": [],
-    "updated": "4 days ago",
+    "updated": "5 days ago",
     "owner": "Ergo",
     "ctx": [
       "1M"
